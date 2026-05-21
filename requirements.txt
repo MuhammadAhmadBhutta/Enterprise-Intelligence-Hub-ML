@@ -1,0 +1,9 @@
+# Web Application Framework
+streamlit
+
+# Automated Machine Learning Base & Engines
+pycaret[full]
+
+# Jupyter Development Tools
+notebook
+ipykernel

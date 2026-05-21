@@ -1,0 +1,171 @@
+2026-05-21 12:08:14,298:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:08:14,298:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:08:14,302:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:08:14,302:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:08:15,321:INFO:Initializing load_model()
+2026-05-21 12:08:15,321:INFO:load_model(model_name=../Models/job_insights_pipeline, platform=None, authentication=None, verbose=True)
+2026-05-21 12:08:15,404:WARNING:C:\Users\Muhammad Ahmad\miniconda3\envs\enterprise_hub\lib\site-packages\_distutils_hack\__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-05-21 12:09:47,262:INFO:Initializing predict_model()
+2026-05-21 12:09:47,263:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000020C1349F6A0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['views', 'compensation'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['pay_period', 'work_type',
+                                             'job_location', 'remote_allowed',
+                                             'level', 'sponsored',
+                                             'job_domain'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordi...
+                 TransformerWrapper(include=['pay_period', 'work_type',
+                                             'level'],
+                                    transformer=OneHotEncoder(cols=['pay_period',
+                                                                    'work_type',
+                                                                    'level'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('rest_encoding',
+                 TransformerWrapper(include=['job_location', 'job_domain'],
+                                    transformer=TargetEncoder(cols=['job_location',
+                                                                    'job_domain'],
+                                                              handle_missing='return_nan'))),
+                ('actual_estimator', Ridge(random_state=101))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000020BD0CF6B90>)
+2026-05-21 12:09:47,263:INFO:Checking exceptions
+2026-05-21 12:09:47,263:INFO:Preloading libraries
+2026-05-21 12:09:47,276:INFO:Set up data.
+2026-05-21 12:09:47,299:INFO:Set up index.
+2026-05-21 12:10:35,883:INFO:Initializing predict_model()
+2026-05-21 12:10:35,883:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000020C1323FAC0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['views', 'compensation'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['pay_period', 'work_type',
+                                             'job_location', 'remote_allowed',
+                                             'level', 'sponsored',
+                                             'job_domain'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordi...
+                 TransformerWrapper(include=['pay_period', 'work_type',
+                                             'level'],
+                                    transformer=OneHotEncoder(cols=['pay_period',
+                                                                    'work_type',
+                                                                    'level'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('rest_encoding',
+                 TransformerWrapper(include=['job_location', 'job_domain'],
+                                    transformer=TargetEncoder(cols=['job_location',
+                                                                    'job_domain'],
+                                                              handle_missing='return_nan'))),
+                ('actual_estimator', Ridge(random_state=101))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000020BC28BBEB0>)
+2026-05-21 12:10:35,884:INFO:Checking exceptions
+2026-05-21 12:10:35,884:INFO:Preloading libraries
+2026-05-21 12:10:35,885:INFO:Set up data.
+2026-05-21 12:10:35,898:INFO:Set up index.
+2026-05-21 12:13:05,965:INFO:Initializing predict_model()
+2026-05-21 12:13:05,971:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000020C132B1D80>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['views', 'compensation'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['pay_period', 'work_type',
+                                             'job_location', 'remote_allowed',
+                                             'level', 'sponsored',
+                                             'job_domain'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordi...
+                 TransformerWrapper(include=['pay_period', 'work_type',
+                                             'level'],
+                                    transformer=OneHotEncoder(cols=['pay_period',
+                                                                    'work_type',
+                                                                    'level'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('rest_encoding',
+                 TransformerWrapper(include=['job_location', 'job_domain'],
+                                    transformer=TargetEncoder(cols=['job_location',
+                                                                    'job_domain'],
+                                                              handle_missing='return_nan'))),
+                ('actual_estimator', Ridge(random_state=101))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000020BCDC084C0>)
+2026-05-21 12:13:05,972:INFO:Checking exceptions
+2026-05-21 12:13:05,972:INFO:Preloading libraries
+2026-05-21 12:13:05,979:INFO:Set up data.
+2026-05-21 12:13:06,009:INFO:Set up index.
+2026-05-21 12:17:03,324:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:17:03,327:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:17:03,333:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:17:03,333:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-05-21 12:17:37,372:INFO:Initializing load_model()
+2026-05-21 12:17:37,374:INFO:load_model(model_name=../Models/fraud_pipeline, platform=None, authentication=None, verbose=True)
+2026-05-21 12:17:37,561:WARNING:C:\Users\Muhammad Ahmad\miniconda3\envs\enterprise_hub\lib\site-packages\_distutils_hack\__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-05-21 12:19:09,257:INFO:Initializing predict_model()
+2026-05-21 12:19:09,260:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001F462B19A20>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['transaction_amount',
+                                             'login_attempts',
+                                             'device_risk_score',
+                                             'transfer_frequency',
+                                             'anomaly_score',
+                                             'account_age_days',
+                                             'transaction_time_hour',
+                                             'failed_transactions_last_30d',
+                                             'avg_monthly_balance',
+                                             'daily_transaction_count',
+                                             'geo_distance_km',
+                                             'session_duration_min...
+                ('onehot_encoding',
+                 TransformerWrapper(include=['payment_channel',
+                                             'authentication_type'],
+                                    transformer=OneHotEncoder(cols=['payment_channel',
+                                                                    'authentication_type'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('balance',
+                 TransformerWrapper(transformer=FixImbalancer(estimator=SMOTE(random_state=42)))),
+                ('actual_estimator', RidgeClassifier(random_state=42))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001F4629A8CA0>)
+2026-05-21 12:19:09,261:INFO:Checking exceptions
+2026-05-21 12:19:09,261:INFO:Preloading libraries
+2026-05-21 12:19:09,272:INFO:Set up data.
+2026-05-21 12:19:09,310:INFO:Set up index.
+2026-05-21 12:19:33,211:INFO:Initializing predict_model()
+2026-05-21 12:19:33,249:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001F46460AD70>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['transaction_amount',
+                                             'login_attempts',
+                                             'device_risk_score',
+                                             'transfer_frequency',
+                                             'anomaly_score',
+                                             'account_age_days',
+                                             'transaction_time_hour',
+                                             'failed_transactions_last_30d',
+                                             'avg_monthly_balance',
+                                             'daily_transaction_count',
+                                             'geo_distance_km',
+                                             'session_duration_min...
+                ('onehot_encoding',
+                 TransformerWrapper(include=['payment_channel',
+                                             'authentication_type'],
+                                    transformer=OneHotEncoder(cols=['payment_channel',
+                                                                    'authentication_type'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('balance',
+                 TransformerWrapper(transformer=FixImbalancer(estimator=SMOTE(random_state=42)))),
+                ('actual_estimator', RidgeClassifier(random_state=42))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001F462AFF7F0>)
+2026-05-21 12:19:33,249:INFO:Checking exceptions
+2026-05-21 12:19:33,250:INFO:Preloading libraries
+2026-05-21 12:19:33,301:INFO:Set up data.
+2026-05-21 12:19:33,418:INFO:Set up index.
